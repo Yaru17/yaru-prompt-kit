@@ -1,0 +1,10 @@
+{
+  "name": "yaru-prompt-kit",
+  "version": "1.0.0",
+  "description": "Search 3,232 prompts offline, write prompts for a specific AI tool, and test them with promptfoo",
+  "author": { "name": "Yaru", "url": "https://github.com/Yaru17" },
+  "homepage": "https://github.com/Yaru17/yaru-prompt-kit",
+  "repository": "https://github.com/Yaru17/yaru-prompt-kit",
+  "license": "MIT",
+  "keywords": ["prompts", "prompt-engineering", "evals", "claude-code"]
+}

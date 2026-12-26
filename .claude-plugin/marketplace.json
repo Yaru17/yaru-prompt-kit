@@ -1,0 +1,13 @@
+{
+  "name": "yaru-prompt-kit",
+  "owner": { "name": "Yaru", "url": "https://github.com/Yaru17" },
+  "metadata": { "description": "Find, write and test AI prompts from one plugin" },
+  "plugins": [
+    {
+      "name": "yaru-prompt-kit",
+      "source": "./plugins/yaru-prompt-kit",
+      "description": "Search 3,232 prompts offline, write prompts for a specific AI tool, and test them with promptfoo",
+      "category": "productivity"
+    }
+  ]
+}
