@@ -1,0 +1,10 @@
+{
+  "name": "comic-print-short",
+  "version": "1.0.0",
+  "description": "Make vertical animated shorts in code: 2D comic heroes in a lit 3D world, with voice, music and sound effects",
+  "author": { "name": "ViktorElenich", "url": "https://github.com/ViktorElenich" },
+  "homepage": "https://github.com/ViktorElenich/comic-print-short",
+  "repository": "https://github.com/ViktorElenich/comic-print-short",
+  "license": "MIT",
+  "keywords": ["video", "shorts", "animation", "threejs"]
+}

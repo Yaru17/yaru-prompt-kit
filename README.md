@@ -1,6 +1,6 @@
 # Yaru Prompt Kit
 
-One Claude Code plugin to find a prompt, write a better one, and test whether it works. Put together by Yaru ([Yaru17](https://github.com/Yaru17)).
+Two Claude Code plugins in one place: a prompt kit to find, write and test prompts, and a maker of comic-style animated shorts. Put together by Yaru ([Yaru17](https://github.com/Yaru17)).
 
 ## Install
 
@@ -9,6 +9,7 @@ In Claude Code:
 ```
 /plugin marketplace add Yaru17/yaru-prompt-kit
 /plugin install yaru-prompt-kit@yaru-prompt-kit
+/plugin install comic-print-short@yaru-prompt-kit
 ```
 
 Or from a downloaded copy: `/plugin marketplace add ./yaru-prompt-kit`
@@ -22,10 +23,11 @@ Or from a downloaded copy: `/plugin marketplace add ./yaru-prompt-kit`
 | "Review my agent's system prompt" | `agent-prompt-patterns` | Yaru |
 | "Compare these two prompts on real cases" | `promptfoo-evals` | Promptfoo |
 | "Take this from idea to tested prompt" | `prompt-kit` | Yaru |
+| "Make a 10-second comic-print short about volcanoes" | `comic-print-short` | ViktorElenich |
 
 There are six more Promptfoo skills for connecting apps and red-teaming your own AI systems. Three of those need a Promptfoo Enterprise account.
 
-The library search needs Python 3. Testing needs Node.js and usually an API key, and test runs can cost money.
+The library search needs Python 3. Testing needs Node.js and usually an API key, and test runs can cost money. The shorts maker needs Node.js 18+, Chrome, ffmpeg, and Python 3 with numpy and scipy.
 
 ## Update the library
 

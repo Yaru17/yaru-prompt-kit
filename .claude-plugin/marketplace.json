@@ -1,12 +1,23 @@
 {
   "name": "yaru-prompt-kit",
-  "owner": { "name": "Yaru", "url": "https://github.com/Yaru17" },
-  "metadata": { "description": "Find, write and test AI prompts from one plugin" },
+  "owner": {
+    "name": "Yaru",
+    "url": "https://github.com/Yaru17"
+  },
+  "metadata": {
+    "description": "Find, write and test AI prompts, and make comic-style animated shorts"
+  },
   "plugins": [
     {
       "name": "yaru-prompt-kit",
       "source": "./plugins/yaru-prompt-kit",
       "description": "Search 3,232 prompts offline, write prompts for a specific AI tool, and test them with promptfoo",
+      "category": "productivity"
+    },
+    {
+      "name": "comic-print-short",
+      "source": "./plugins/comic-print-short",
+      "description": "Make vertical animated shorts in code: 2D comic heroes in a lit 3D world. By ViktorElenich",
       "category": "productivity"
     }
   ]
